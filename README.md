@@ -1,6 +1,6 @@
-# NitrklShare
+# Shareit
 
-NitrklShare is a full-stack social sharing application. Users can publish text and media posts, browse a ranked feed, search for content, like and comment on posts, and view user profiles. The application combines a conventional HTTP API with Redis-backed caching and rate limits, plus Socket.IO events for live updates.
+Shareit is a full-stack social sharing application. Users can publish text and media posts, browse a ranked feed, search for content, like and comment on posts, and view user profiles. The application combines a conventional HTTP API with Redis-backed caching and rate limits, plus Socket.IO events for live updates.
 
 This README is written as a technical project walkthrough: it describes the architecture, request flows, design decisions, operational setup, and current trade-offs.
 
