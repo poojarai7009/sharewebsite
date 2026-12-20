@@ -1,7 +1,7 @@
 {
-  "name": "nitrklshare",
+  "name": "shareit",
   "version": "1.0.0",
-  "description": "NitrklShare — A social media sharing platform",
+  "description": "Shareit — A social media sharing platform",
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
